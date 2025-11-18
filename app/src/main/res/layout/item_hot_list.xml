@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 热榜列表项 -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="16dp"
+    android:background="@android:color/white"
+    android:gravity="center_vertical">
+
+    <!-- 排名 -->
+    <TextView
+        android:id="@+id/tv_rank"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:text="1"
+        android:textSize="16sp"
+        android:textColor="#FF6B6B"
+        android:textStyle="bold"
+        android:gravity="center"
+        tools:text="1" />
+
+    <!-- 内容区域 -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="12dp">
+
+        <!-- 标题 -->
+        <TextView
+            android:id="@+id/tv_hot_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="热榜标题"
+            android:textSize="15sp"
+            android:textColor="#1a1a1a"
+            android:textStyle="bold"
+            android:maxLines="2"
+            android:ellipsize="end"
+            tools:text="某某话题登上热搜，引发网友热议" />
+
+        <!-- 热度 -->
+        <TextView
+            android:id="@+id/tv_hot_count"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="123万 热度"
+            android:textSize="12sp"
+            android:textColor="#999999"
+            android:layout_marginTop="4dp"
+            tools:text="123万 热度" />
+    </LinearLayout>
+
+    <!-- 缩略图 -->
+    <ImageView
+        android:id="@+id/iv_hot_image"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:scaleType="centerCrop"
+        android:background="#F0F0F0"
+        tools:src="@mipmap/ic_launcher" />
+
+</LinearLayout>

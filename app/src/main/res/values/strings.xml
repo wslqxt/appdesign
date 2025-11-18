@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">zhihu</string>
+
+    <!-- 登录相关 -->
+    <string name="create_an_account">创建账户</string>
+    <string name="create_account">创建账户</string>
+    <string name="update_password">更新密码</string>
+    <string name="email">邮箱</string>
+    <string name="account">账户</string>
+    <string name="new_password">新密码</string>
+    <string name="verify_new_password">确认新密码</string>
+    <string name="update">更新</string>
+    <string name="login">登录</string>
+    <string name="sign_up">注册</string>
+    <string name="forgot_password">忘记密码？</string>
+    <string name="password">密码</string>
+    <string name="username">用户名</string>
+    <string name="confirm_password">确认密码</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>

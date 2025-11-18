@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 自定义底部导航栏 -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/bottom_navigation"
+    android:layout_width="match_parent"
+    android:layout_height="70dp"
+    android:background="@android:color/white"
+    android:elevation="8dp"
+    android:orientation="horizontal"
+    android:gravity="center"
+    android:paddingTop="8dp"
+    android:paddingBottom="8dp">
+
+    <!-- 首页 -->
+    <LinearLayout
+        android:id="@+id/nav_home"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:clickable="true"
+        android:focusable="true"
+        android:background="?attr/selectableItemBackgroundBorderless">
+
+        <ImageView
+            android:id="@+id/nav_home_icon"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/home" />
+
+        <TextView
+            android:id="@+id/nav_home_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="首页"
+            android:textSize="11sp"
+            android:textColor="#999999"
+            android:layout_marginTop="4dp"
+            android:includeFontPadding="false" />
+    </LinearLayout>
+
+    <!-- 统计 -->
+    <LinearLayout
+        android:id="@+id/nav_member"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:clickable="true"
+        android:focusable="true"
+        android:background="?attr/selectableItemBackgroundBorderless">
+
+        <ImageView
+            android:id="@+id/nav_member_icon"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/count" />
+
+        <TextView
+            android:id="@+id/nav_member_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="统计"
+            android:textSize="11sp"
+            android:textColor="#999999"
+            android:layout_marginTop="4dp"
+            android:includeFontPadding="false" />
+    </LinearLayout>
+
+    <!-- 创作 -->
+    <LinearLayout
+        android:id="@+id/nav_explore"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:clickable="true"
+        android:focusable="true"
+        android:background="?attr/selectableItemBackgroundBorderless">
+
+        <ImageView
+            android:id="@+id/nav_explore_icon"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/create" />
+
+        <TextView
+            android:id="@+id/nav_explore_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="创作"
+            android:textSize="11sp"
+            android:textColor="#999999"
+            android:layout_marginTop="4dp"
+            android:includeFontPadding="false" />
+    </LinearLayout>
+
+    <!-- 消息 -->
+    <LinearLayout
+        android:id="@+id/nav_notification"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:clickable="true"
+        android:focusable="true"
+        android:background="?attr/selectableItemBackgroundBorderless">
+
+        <ImageView
+            android:id="@+id/nav_notification_icon"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/message" />
+
+        <TextView
+            android:id="@+id/nav_notification_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="消息"
+            android:textSize="11sp"
+            android:textColor="#999999"
+            android:layout_marginTop="4dp"
+            android:includeFontPadding="false" />
+    </LinearLayout>
+
+    <!-- 我的 -->
+    <LinearLayout
+        android:id="@+id/nav_profile"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:clickable="true"
+        android:focusable="true"
+        android:background="?attr/selectableItemBackgroundBorderless">
+
+        <ImageView
+            android:id="@+id/nav_profile_icon"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/mine" />
+
+        <TextView
+            android:id="@+id/nav_profile_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="我的"
+            android:textSize="11sp"
+            android:textColor="#999999"
+            android:layout_marginTop="4dp"
+            android:includeFontPadding="false" />
+    </LinearLayout>
+
+</LinearLayout>
